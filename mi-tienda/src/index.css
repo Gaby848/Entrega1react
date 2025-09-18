@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilos de la barra de navegación */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 1rem 2rem;
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Widget del carrito */
+.cart-widget {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.cart-count {
+  background: red;
+  border-radius: 50%;
+  padding: 0.2rem 0.5rem;
+  margin-left: 4px;
+  font-size: 0.8rem;
+  color: #fff;
+}
+
+/* Contenedor de productos */
+.item-list-container {
+  text-align: center;
+  margin-top: 2rem;
+}
